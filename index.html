@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff0f5">
+<title>Happy Birthday, Bangaram ❤️</title>
+<style>
+:root{--pink:#e84f86;--deep:#8e315b;--cream:#fff8f7;--ink:#4a2838}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:linear-gradient(160deg,#fff7f8,#ffe8f0 48%,#fff5ed);color:var(--ink);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+button{font:inherit}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:48px 20px;position:relative;isolation:isolate}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(2px);z-index:-1;background:#f7b7cd66}
+.hero:before{width:260px;height:260px;top:8%;left:-100px}.hero:after{width:330px;height:330px;bottom:3%;right:-130px}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font:12px Arial,sans-serif;color:#a65a78}
+h1{font-size:clamp(3.1rem,11vw,6.8rem);line-height:.98;margin:18px 0;color:var(--deep);font-weight:normal}
+h1 span{display:block;font-style:italic;color:var(--pink)}
+.subtitle{font:16px/1.7 Arial,sans-serif;max-width:520px;margin:22px auto;color:#80556a}
+.pill{border:0;border-radius:999px;background:var(--pink);color:white;padding:15px 25px;box-shadow:0 9px 24px #d64b7c38;cursor:pointer;margin:12px 6px;transition:.2s}
+.pill:hover{transform:translateY(-2px);background:#cf3f73}
+.music{position:fixed;right:16px;top:16px;z-index:5;background:#ffffffdf;color:var(--deep);border:1px solid #f2c4d4;border-radius:30px;padding:10px 14px;cursor:pointer;font:13px Arial,sans-serif;box-shadow:0 4px 18px #7b31551a}
+section{padding:76px 20px;max-width:1100px;margin:auto}
+.section-title{text-align:center;font-size:clamp(2rem,6vw,3.5rem);font-weight:normal;color:var(--deep);margin:0 0 12px}
+.section-note{text-align:center;font:14px/1.7 Arial,sans-serif;color:#93667b;margin:0 auto 34px;max-width:540px}
+.gallery{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.photo{position:relative;overflow:hidden;border-radius:22px;background:#f4d4df;box-shadow:0 12px 28px #71334a1a;min-height:230px;cursor:pointer}
+.photo:nth-child(1),.photo:nth-child(4){grid-column:span 3;height:390px}
+.photo:nth-child(2),.photo:nth-child(3),.photo:nth-child(5){grid-column:span 2;height:310px}
+.photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.photo:hover img{transform:scale(1.045)}
+.photo:after{content:"♥";position:absolute;bottom:13px;right:16px;color:white;text-shadow:0 2px 8px #54203b;font-size:23px}
+.letter-wrap{max-width:760px;margin:auto;background:#fffaf9d9;border:1px solid #f4d3de;border-radius:28px;padding:clamp(24px,6vw,54px);box-shadow:0 18px 50px #8e315b12}
+.letter-wrap p{font-size:18px;line-height:1.9;margin:0 0 17px;color:#634253}
+.letter-wrap .salute{font-style:italic;color:var(--pink);font-size:24px}
+.signature{font-size:24px!important;color:var(--deep)!important;font-style:italic;margin-top:28px!important}
+.hidden-letter{display:none}
+.reveal{text-align:center;margin-top:24px}
+footer{text-align:center;padding:35px 20px 55px;color:#a36b82;font:13px Arial,sans-serif}
+.heart{position:fixed;bottom:-30px;pointer-events:none;z-index:4;animation:floatUp 5s linear forwards;opacity:.75}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+.overlay{position:fixed;inset:0;background:#1d1019ed;z-index:10;display:none;place-items:center;padding:20px}
+.overlay.open{display:grid}
+.overlay img{max-width:min(92vw,800px);max-height:86vh;object-fit:contain;border-radius:14px}
+.close{position:absolute;top:18px;right:20px;color:white;background:none;border:0;font-size:34px;cursor:pointer}
+@media(max-width:650px){section{padding:58px 16px}.gallery{gap:9px}.photo:nth-child(n){grid-column:span 6;height:360px;min-height:0}.photo:nth-child(2),.photo:nth-child(3),.photo:nth-child(5){height:300px}.letter-wrap p{font-size:16px}}
+</style>
+</head>
+<body>
+<button class="music" id="musicBtn" aria-label="Toggle background music">♫ Play music</button>
+<header class="hero">
+  <div>
+    <div class="eyebrow">A little page made with love</div>
+    <h1>Happy Birthday,<span>Bangaram ❤️</span></h1>
+    <p class="subtitle">For the person who makes ordinary moments feel like memories worth keeping.</p>
+    <button class="pill" onclick="document.getElementById('memories').scrollIntoView({behavior:'smooth'})">Open our memories ↓</button>
+    <button class="pill" onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">A letter for you 💌</button>
+  </div>
+</header>
+
+<section id="memories">
+  <h2 class="section-title">Our little memories</h2>
+  <p class="section-note">Five moments, countless feelings. Tap any photo to see it a little closer.</p>
+  <div class="gallery">
+    <div class="photo"><img src="photos/our-selfie.jpg" alt="A close selfie together" loading="lazy"></div>
+    <div class="photo"><img src="photos/our-outdoor-memory.jpg" alt="Together outdoors in a green field" loading="lazy"></div>
+    <div class="photo"><img src="photos/her-smile.jpg" alt="A sweet portrait" loading="lazy"></div>
+    <div class="photo"><img src="photos/pink-saree.jpg" alt="A beautiful pink saree memory" loading="lazy"></div>
+    <div class="photo"><img src="photos/together.jpg" alt="A mirror memory together" loading="lazy"></div>
+  </div>
+</section>
+
+<section id="letter">
+  <h2 class="section-title">A letter from my heart</h2>
+  <p class="section-note">Some feelings deserve more than a simple birthday message.</p>
+  <div class="letter-wrap">
+    <div id="teaser">
+      <p class="salute">My dearest Bangaram,</p>
+      <p>Today is all about you. I made this little corner of the internet to celebrate you, our memories, and the happiness you bring into my life.</p>
+      <div class="reveal"><button class="pill" id="revealBtn">Read your letter ❤️</button></div>
+    </div>
+    <div id="fullLetter" class="hidden-letter">
+      <p class="salute">My dearest Bangaram,</p>
+      <p>Happy Birthday! ❤️</p>
+      <p>I may not always find the perfect words to explain what you mean to me, but I hope you never doubt how special you are. Your smile, your little ways, and the moments we share have a place in my heart that nobody else can take.</p>
+      <p>When I look at these pictures, I don't just see photos. I see little pieces of our story — the simple moments, the laughter, the closeness, and memories I wish I could pause and keep forever.</p>
+      <p>I hope this new year of your life brings you endless happiness, good health, courage for every dream, and reasons to smile even on difficult days. Never stop believing in yourself. You deserve beautiful things, peaceful days, and a life full of love.</p>
+      <p>Whatever life brings, I hope we keep making memories, supporting each other, and finding reasons to laugh together. Thank you for being you and for making so many moments meaningful.</p>
+      <p>Have the happiest birthday, Bangaram. Keep smiling — that smile is precious. ❤️</p>
+      <p class="signature">With all my love,<br>Nanna ❤️</p>
+    </div>
+  </div>
+</section>
+<footer>Made with love, just for Bangaram · Happy Birthday ❤️</footer>
+
+<div class="overlay" id="overlay"><button class="close" id="closeOverlay" aria-label="Close">×</button><img id="largePhoto" alt="Selected memory"></div>
+<script>
+const overlay=document.getElementById('overlay'),largePhoto=document.getElementById('largePhoto');
+document.querySelectorAll('.photo img').forEach(img=>img.addEventListener('click',()=>{largePhoto.src=img.src;overlay.classList.add('open')}));
+document.getElementById('closeOverlay').onclick=()=>overlay.classList.remove('open');
+overlay.addEventListener('click',e=>{if(e.target===overlay)overlay.classList.remove('open')});
+document.getElementById('revealBtn').onclick=()=>{document.getElementById('teaser').style.display='none';document.getElementById('fullLetter').style.display='block';hearts(24)};
+function hearts(n=12){for(let i=0;i<n;i++){setTimeout(()=>{const h=document.createElement('div');h.className='heart';h.textContent=['♥','♡','💗'][Math.floor(Math.random()*3)];h.style.left=Math.random()*100+'vw';h.style.fontSize=(16+Math.random()*22)+'px';h.style.color=['#e84f86','#f49abb','#c45b89'][Math.floor(Math.random()*3)];document.body.appendChild(h);setTimeout(()=>h.remove(),5200)},i*110)}}
+setInterval(()=>{if(Math.random()>.45)hearts(1)},1800);
+
+// A gentle, original synthesized melody. Browsers start audio only after the visitor taps Play.
+let audioCtx=null, melodyTimer=null, playing=false, noteIndex=0;
+const notes=[523.25,659.25,783.99,659.25,587.33,659.25,523.25,392.00];
+function playNote(){
+  if(!audioCtx||!playing)return;
+  const now=audioCtx.currentTime, osc=audioCtx.createOscillator(), gain=audioCtx.createGain();
+  osc.type='sine';osc.frequency.value=notes[noteIndex%notes.length];
+  gain.gain.setValueAtTime(0.0001,now);gain.gain.exponentialRampToValueAtTime(.045,now+.08);gain.gain.exponentialRampToValueAtTime(.0001,now+.65);
+  osc.connect(gain);gain.connect(audioCtx.destination);osc.start(now);osc.stop(now+.7);noteIndex++;
+}
+const musicBtn=document.getElementById('musicBtn');
+musicBtn.onclick=async()=>{
+  if(!audioCtx)audioCtx=new (window.AudioContext||window.webkitAudioContext)();
+  if(audioCtx.state==='suspended')await audioCtx.resume();
+  playing=!playing;
+  if(playing){playNote();melodyTimer=setInterval(playNote,720);musicBtn.textContent='♫ Pause music'}
+  else{clearInterval(melodyTimer);musicBtn.textContent='♫ Play music'}
+};
+</script>
+</body>
+</html>
